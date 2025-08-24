@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PostVirtual — Digital Agency</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="#">
+          <img src="assets/Frame 9.png" alt="Site Logo" />
+        </a>
+
+        <input id="nav-toggle" type="checkbox" />
+        <label class="burger" for="nav-toggle"
+          ><span></span><span></span><span></span
+        ></label>
+
+        <nav class="menu">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact">Use Cases</a>
+          <a href="#contact">Pricing</a>
+          <a href="#" class="btn btn--primary">Request Demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1>Navigating the digital landscape for success</h1>
+          <p>
+            We help businesses grow with modern marketing, clean design, and
+            data-driven strategy.
+          </p>
+          <div class="hero__cta">
+            <a href="#services" class="btn-btn--ghosts">Book a Consultation</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="assets/Illustration.png" alt="Hero Illustration" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients -->
+    <section class="clients">
+      <div class="container clients__row">
+        <img src="assets/Company logo (1).png" alt="Amazon" />
+        <img src="assets/Company logo.png" alt="Dribbble" />
+        <img src="assets/Vector (1).png" alt="HubSpot" />
+        <img src="assets/Vector (2).png" alt="Notion" />
+        <img src="assets/Vector (3).png" alt="Netflix" />
+        <img src="assets/Vector.png" alt="Zoom" />
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="Services">Services</h2>
+          <p>
+            At our digital marketing agency, we offer a range of services to
+            help businesses grow and succeed online. These services include:
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card card--light">
+            <img
+              class="card__img"
+              src="assets/Card.png"
+              alt="Search Engine Optimization"
+            />
+          </article>
+
+          <article class="card card--green">
+            <img
+              class="card__img"
+              src="assets/Card (1).png"
+              alt="Digital Marketing"
+            />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="process">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our Working Process</h2>
+          <p>Step-by-Step Guide to Achieving Your Business Goals</p>
+        </div>
+
+        <div class="accordion">
+          <details open>
+            <summary><span>01</span> Consultation</summary>
+            <p>
+              We understand your goals, audience, and brand voice to map out a
+              winning plan.
+            </p>
+          </details>
+          <details>
+            <summary><span>02</span> Research and Strategy Development</summary>
+            <p>
+              We conduct market and competitor research and design a data-driven
+              roadmap.
+            </p>
+          </details>
+          <details>
+            <summary><span>03</span> Implementation</summary>
+            <p>
+              Our team executes design, content, and ads using best-in-class
+              tools.
+            </p>
+          </details>
+          <details>
+            <summary><span>04</span> Monitoring and Optimization</summary>
+            <p>
+              We track KPIs and iterate to improve performance across channels.
+            </p>
+          </details>
+          <details>
+            <summary><span>05</span> Reporting and Communication</summary>
+            <p>Clear reports and regular check-ins keep you in the loop.</p>
+          </details>
+          <details>
+            <summary><span>06</span> Continual Improvement</summary>
+            <p>
+              We apply learnings to scale what's working and retire what's not.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact Us</h2>
+          <p>Have a project in mind? Tell us about it.</p>
+        </div>
+        <form class="form">
+          <div class="form__row">
+            <label
+              >Full Name
+              <input type="text" placeholder="Your name" required />
+            </label>
+            <label
+              >Email
+              <input type="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+          <div class="form__row">
+            <label
+              >Subject
+              <input type="text" placeholder="How can we help?" required />
+            </label>
+          </div>
+          <label
+            >Message
+            <textarea
+              rows="5"
+              placeholder="Write your message..."
+              required
+            ></textarea>
+          </label>
+          <button class="btn btn--primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <img src="assets/Frame 9.png" alt="Logo" />
+          <p>Purpose-built strategies for modern brands.</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer__cta">
+          <a href="#" class="btn btn--primary">Request Demo</a>
+        </div>
+        <div class="footer__bottom">
+          <p>© 2025 PostVirtual. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
